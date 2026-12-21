@@ -1340,6 +1340,7 @@ on post-fs-data
     # Fingerprint
     mkdir /dev/validity 0770 system system
     mkdir /data/validity 0770 system system
+    mkdir /data/biometrics 0770 system system
 
     chmod 0660 /dev/vfsspi
     chown system system /dev/vfsspi
