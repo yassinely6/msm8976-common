@@ -23,12 +23,49 @@ if [[ ! -d "$MY_DIR" ]]; then MY_DIR="$PWD"; fi
 
 CM_ROOT="$MY_DIR"/../../..
 
-HELPER="$CM_ROOT"/vendor/lineage/build/tools/extract_utils.sh
+HELPER="$CM_ROOT"/tools/extract-utils/extract_utils.sh
 if [ ! -f "$HELPER" ]; then
     echo "Unable to find helper script at $HELPER"
     exit 1
 fi
 . "$HELPER"
+
+patch_blob_hex() {
+    python3 - "$1" "$2" "$3" "$4" <<'EOF'
+import pathlib, sys
+p = pathlib.Path(sys.argv[1])
+off = int(sys.argv[2], 16)
+old = bytes.fromhex(sys.argv[3])
+new = bytes.fromhex(sys.argv[4])
+data = bytearray(p.read_bytes())
+cur = bytes(data[off:off+len(old)])
+if cur == old:
+    data[off:off+len(new)] = new
+    p.write_bytes(data)
+elif cur != new:
+    raise SystemExit(f"Unexpected bytes in {p} at 0x{off:x}: {cur.hex()}")
+EOF
+}
+
+function blob_fixup() {
+    case "${1}" in
+        lib/hw/camera.vendor.msm8952.so)
+            patch_blob_hex "${2}" 0x3aea0 2de9f04f 00207047
+            ;;
+        vendor/lib/libmmqjpeg_codec.so)
+            patch_blob_hex "${2}" 0x2a94c 01 09
+            ;;
+        vendor/lib/libqomx_jpegenc.so)
+            patch_blob_hex "${2}" 0x21bcc 01 09
+            ;;
+        vendor/lib/libqomx_jpegenc_pipe.so)
+            patch_blob_hex "${2}" 0x25b68 01 09
+            ;;
+        vendor/lib/libqomx_jpegdec.so)
+            patch_blob_hex "${2}" 0x12cd0 01 09
+            ;;
+    esac
+}
 
 while getopts ":nhsd:" options
 do
