@@ -1,0 +1,8 @@
+on post-fs
+    # TWRP 3.7.0_9-0 creates /data/media/0/TWRP/.twrps with u:object_r:rootfs:s0.
+    # Android 13 init skips /data/media during restorecon_recursive /data, causing
+    # vold prepareUserData to fail with avc denied { setattr } on rootfs.
+    # Relabel only the TWRP-created path chain before post-fs-data/init_user0.
+    restorecon /data/media
+    restorecon /data/media/0
+    restorecon_recursive /data/media/0/TWRP
