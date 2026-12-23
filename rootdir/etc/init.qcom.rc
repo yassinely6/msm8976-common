@@ -228,6 +228,8 @@ on boot
     chown system radio /sys/class/sec/tsp/cmd
     chown system system /sys/class/sec/tsp/input/enabled
     chmod 0660 /sys/class/sec/tsp/input/enabled
+    chown system system /sys/devices/soc.0/7af7000.i2c/i2c-7/7-0020/dt2w_enable
+    chmod 0660 /sys/devices/soc.0/7af7000.i2c/i2c-7/7-0020/dt2w_enable
     chown system system /sys/class/sec/sec_touchkey/input/enabled
     chmod 0660 /sys/class/sec/sec_touchkey/input/enabled
     chown system system /sys/class/sec/sec_touchkey/brightness

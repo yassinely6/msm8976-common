@@ -312,3 +312,7 @@ PRODUCT_COPY_FILES += \
 # Fingerprint
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.3-service.samsung
+
+# Power HAL
+PRODUCT_PACKAGES += \
+    android.hardware.power-service-qti

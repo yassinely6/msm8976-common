@@ -188,6 +188,7 @@ TARGET_PER_MGR_ENABLED := true
 
 # Power
 TARGET_USES_INTERACTION_BOOST := true
+TARGET_TAP_TO_WAKE_NODE := /sys/devices/soc.0/7af7000.i2c/i2c-7/7-0020/dt2w_enable
 
 # Properties
 TARGET_PRODUCT_PROP += $(VENDOR_PATH)/product.prop

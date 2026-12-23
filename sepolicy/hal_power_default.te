@@ -1,0 +1,2 @@
+# Allow Power HAL to toggle double tap to wake
+allow hal_power_default sysfs_dt2w:file rw_file_perms;
