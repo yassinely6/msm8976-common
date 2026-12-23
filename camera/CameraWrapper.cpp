@@ -108,7 +108,19 @@ static int check_vendor_module()
     return rv;
 }
 
-static char *camera_fixup_getparams(int id __unused, const char *settings)
+static void prepend_size_if_missing(CameraParameters &params, const char *key, const char *size)
+{
+    const char *val = params.get(key);
+    if (!val || strstr(val, size))
+        return;
+
+    String8 updated(size);
+    updated.append(",");
+    updated.append(val);
+    params.set(key, updated.string());
+}
+
+static char *camera_fixup_getparams(int id, const char *settings)
 {
     CameraParameters params;
     params.unflatten(String8(settings));
@@ -119,6 +131,11 @@ static char *camera_fixup_getparams(int id __unused, const char *settings)
 #endif
 
     // Stub
+
+    if (id == 0) {
+        prepend_size_if_missing(params, CameraParameters::KEY_SUPPORTED_VIDEO_SIZES, "2560x1440");
+        prepend_size_if_missing(params, CameraParameters::KEY_SUPPORTED_PREVIEW_SIZES, "2560x1440");
+    }
 
 #if !LOG_NDEBUG
     ALOGV("%s: fixed parameters:", __FUNCTION__);
