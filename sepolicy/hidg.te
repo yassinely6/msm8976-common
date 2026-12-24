@@ -1,0 +1,2 @@
+allow hidg_device tmpfs:filesystem associate;
+allow untrusted_app_all hidg_device:chr_file { open read write append ioctl getattr lock };

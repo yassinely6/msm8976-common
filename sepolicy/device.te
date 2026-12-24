@@ -3,3 +3,6 @@ type efs_block_device, dev_type;
 
 # Fingerprint
 type vfsspi_device, dev_type;
+
+# USB HID gadget nodes
+type hidg_device, dev_type, mlstrustedobject;

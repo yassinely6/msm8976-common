@@ -336,3 +336,6 @@ subsystem msm_camera
 /sys/devices/iio:device* events/in_step_detector_thresh_rising_value	0760  system   radio
 /sys/devices/iio:device* events/in_tilt_thresh_rising_en		0760  system   radio
 /sys/devices/iio:device* events/in_tilt_thresh_rising_value		0760  system   radio
+
+# USB HID gadget nodes
+/dev/hidg*                0666   root       root
