@@ -52,8 +52,6 @@ ro.opengles.version=196610
 ro.sf.lcd_density=320
 debug.sf.latch_unsignaled=1
 debug.sf.enable_gl_backpressure=1
-debug.sf.latch_unsignaled=1
-debug.hwui.profile=true
 
 # Graphics
 debug.renderengine.backend=threaded
@@ -74,8 +72,8 @@ debug.stagefright.omx_default_rank=0
 debug.stagefright.ccodec=0
 
 # Miracast (Wireless Display)
-wlan.wfd.hdcp=disable 
-persist.debug.wfd.enable=1 
+wlan.wfd.hdcp=disable
+persist.debug.wfd.enable=1
 persist.sys.wfd.virtual=0
 
 # Perf
