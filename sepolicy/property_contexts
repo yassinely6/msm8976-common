@@ -6,3 +6,7 @@ storage.efs_sync.done          u:object_r:rmt_storage_prop:s0
 ro.camera.                     u:object_r:camera_prop:s0
 ro.csc.sales_code              u:object_r:camera_prop:s0
 sys.cameramode.                u:object_r:camera_prop:s0
+persist.capture.burst.exposures u:object_r:camera_prop:s0
+persist.denoise.process.plates  u:object_r:camera_prop:s0
+persist.tnr.process.plates      u:object_r:camera_prop:s0
+ro.build.PDA                    u:object_r:camera_prop:s0
