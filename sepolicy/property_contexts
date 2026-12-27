@@ -10,3 +10,4 @@ persist.capture.burst.exposures u:object_r:camera_prop:s0
 persist.denoise.process.plates  u:object_r:camera_prop:s0
 persist.tnr.process.plates      u:object_r:camera_prop:s0
 ro.build.PDA                    u:object_r:camera_prop:s0
+ro.chipname                     u:object_r:chipname_prop:s0
