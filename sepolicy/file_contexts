@@ -50,7 +50,7 @@
 # Rootfs
 /bt_firmware(/.*)?						u:object_r:firmware_file:s0
 /firmware-modem(/.*)?						u:object_r:firmware_file:s0
-/tombstones(/.*)?						u:object_r:firmware_file:s0
+/tombstones                                                    u:object_r:rootfs:s0
 
 # SEC
 /sys/devices/virtual/sec/sec_key(/.*)?                          u:object_r:sysfs_sec_key:s0
