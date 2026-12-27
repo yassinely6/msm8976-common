@@ -50,7 +50,13 @@ EOF
 function blob_fixup() {
     case "${1}" in
         lib/hw/camera.vendor.msm8952.so)
+            # Disable legacy display.qservice IPC
             patch_blob_hex "${2}" 0x3aea0 2de9f04f 00207047
+            # Disable SecCameraPreviewFrameScheduler SurfaceFlinger VSync polling
+            patch_blob_hex "${2}" 0x8b794 2de9f047 00207047
+            patch_blob_hex "${2}" 0x8b9d8 2de9f04f05462ded068b012085b00c46a9f7c6ee0646 00220023c0e90023c0e90223c1e91423c1e916237047
+            # Redirect persist.debug.sf.showfps -> persist.camera.debug.fps (camera_prop)
+            patch_blob_hex "${2}" 0x95431 706572736973742e64656275672e73662e73686f77667073 706572736973742e63616d6572612e64656275672e667073
             ;;
         vendor/lib/libmmqjpeg_codec.so)
             patch_blob_hex "${2}" 0x2a94c 01 09
