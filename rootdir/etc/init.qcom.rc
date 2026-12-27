@@ -1472,3 +1472,6 @@ on property:vold.decrypt=trigger_restart_framework
     
 on property:apexd.status=ready
     mount none /system/etc/swcodec/ld.config.txt /apex/com.android.media.swcodec/etc/ld.config.txt bind
+
+on property:ro.boot.debug_level=*
+    setprop ro.debug_level ${ro.boot.debug_level}
