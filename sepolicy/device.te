@@ -6,3 +6,6 @@ type vfsspi_device, dev_type;
 
 # USB HID gadget nodes
 type hidg_device, dev_type, mlstrustedobject;
+
+# DSP
+type dsp_block_device, dev_type;
