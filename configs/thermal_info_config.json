@@ -3,8 +3,24 @@
         {
             "Name": "tsens_tz_sensor9",
             "Type": "CPU",
-            "HotThreshold": ["NAN", 75.0, 85.0, 90.0, 95.0, 105.0, 115.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                75.0,
+                85.0,
+                90.0,
+                95.0,
+                105.0,
+                115.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": false
@@ -12,8 +28,24 @@
         {
             "Name": "tsens_tz_sensor4",
             "Type": "CPU",
-            "HotThreshold": ["NAN", 75.0, 85.0, 90.0, 95.0, 105.0, 115.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                75.0,
+                85.0,
+                90.0,
+                95.0,
+                105.0,
+                115.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": false
@@ -21,8 +53,24 @@
         {
             "Name": "tsens_tz_sensor5",
             "Type": "CPU",
-            "HotThreshold": ["NAN", 75.0, 85.0, 90.0, 95.0, 105.0, 115.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                75.0,
+                85.0,
+                90.0,
+                95.0,
+                105.0,
+                115.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": false
@@ -30,8 +78,24 @@
         {
             "Name": "tsens_tz_sensor6",
             "Type": "CPU",
-            "HotThreshold": ["NAN", 75.0, 85.0, 90.0, 95.0, 105.0, 115.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                75.0,
+                85.0,
+                90.0,
+                95.0,
+                105.0,
+                115.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": false
@@ -39,8 +103,24 @@
         {
             "Name": "tsens_tz_sensor7",
             "Type": "CPU",
-            "HotThreshold": ["NAN", 75.0, 85.0, 90.0, 95.0, 105.0, 115.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                75.0,
+                85.0,
+                90.0,
+                95.0,
+                105.0,
+                115.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": false
@@ -48,8 +128,24 @@
         {
             "Name": "tsens_tz_sensor8",
             "Type": "CPU",
-            "HotThreshold": ["NAN", 75.0, 85.0, 90.0, 95.0, 105.0, 115.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                75.0,
+                85.0,
+                90.0,
+                95.0,
+                105.0,
+                115.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": false
@@ -57,8 +153,24 @@
         {
             "Name": "tsens_tz_sensor10",
             "Type": "GPU",
-            "HotThreshold": ["NAN", 70.0, 80.0, 85.0, 95.0, 105.0, 115.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                70.0,
+                80.0,
+                85.0,
+                95.0,
+                105.0,
+                115.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": false
@@ -66,8 +178,24 @@
         {
             "Name": "case_therm",
             "Type": "SKIN",
-            "HotThreshold": ["NAN", 39.0, 42.0, 46.0, 50.0, 54.0, 58.0],
-            "HotHysteresis": [0.0, 2.0, 3.0, 3.0, 3.0, 3.0, 3.0],
+            "HotThreshold": [
+                "NAN",
+                39.0,
+                42.0,
+                46.0,
+                50.0,
+                54.0,
+                58.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                3.0,
+                3.0,
+                3.0,
+                3.0,
+                3.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 1.0,
             "Monitor": true
@@ -75,8 +203,24 @@
         {
             "Name": "battery",
             "Type": "BATTERY",
-            "HotThreshold": ["NAN", 42.0, 45.0, 48.0, 52.0, 56.0, 60.0],
-            "HotHysteresis": [0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+            "HotThreshold": [
+                "NAN",
+                42.0,
+                45.0,
+                48.0,
+                52.0,
+                56.0,
+                60.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0,
+                2.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 0.001,
             "Monitor": true
@@ -84,11 +228,33 @@
         {
             "Name": "pm8950_tz",
             "Type": "UNKNOWN",
-            "HotThreshold": ["NAN", "NAN", "NAN", 95.0, 105.0, 125.0, 145.0],
-            "HotHysteresis": [0.0, 0.0, 0.0, 5.0, 5.0, 5.0, 5.0],
+            "HotThreshold": [
+                "NAN",
+                "NAN",
+                "NAN",
+                95.0,
+                105.0,
+                125.0,
+                145.0
+            ],
+            "HotHysteresis": [
+                0.0,
+                0.0,
+                0.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+            ],
             "VrThreshold": "NAN",
             "Multiplier": 0.001,
             "Monitor": false
+        }
+    ],
+    "CoolingDevices": [
+        {
+            "Name": "battery",
+            "Type": "BATTERY"
         }
     ]
 }
