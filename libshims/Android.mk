@@ -33,3 +33,12 @@ LOCAL_MODULE := libshims_rild_socket
 LOCAL_MODULE_TAGS := optional
 
 include $(BUILD_SHARED_LIBRARY)
+
+include $(CLEAR_VARS)
+
+LOCAL_SRC_FILES := gnss_shim.c
+LOCAL_SHARED_LIBRARIES := liblog libdl
+LOCAL_MODULE := libshims_gnss
+LOCAL_MODULE_TAGS := optional
+
+include $(BUILD_SHARED_LIBRARY)

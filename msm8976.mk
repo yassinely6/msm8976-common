@@ -159,7 +159,8 @@ PRODUCT_PACKAGES += \
 # GPS
 PRODUCT_PACKAGES += \
     libcurl \
-    libshims_get_process_name
+    libshims_get_process_name \
+    libshims_gnss
 
 PRODUCT_PACKAGES += \
     flp.conf \
