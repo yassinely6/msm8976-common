@@ -232,6 +232,10 @@ PRODUCT_PACKAGES += \
     libtinyxml \
     libxml2
 
+# Cgroups
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json
+
 # Ramdisk
 PRODUCT_PACKAGES += \
     fstab.qcom
