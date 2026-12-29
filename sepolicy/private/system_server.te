@@ -1,0 +1,5 @@
+# Legacy kernel 3.10 lacks cgroup2; cpuacct is mounted at /dev/cg2_bpf with
+# label cgroup instead of cgroup_v2. Match AOSP cgroup_v2 perms so
+# ActivityManager/libprocessgroup createProcessGroup() works for isolated apps.
+allow system_server cgroup:dir create_dir_perms;
+allow system_server cgroup:file { r_file_perms setattr };
