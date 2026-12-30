@@ -40,10 +40,8 @@ media.camera.ts.monotonic=1
 ro.sys.fw.dex2oat_thread_count=4
 
 # Display
-debug.egl.hw=0
 debug.enable.sglscale=1
 debug.mdpcomp.logs=0
-debug.sf.hw=0
 dev.pm.dyn_samplingrate=1
 persist.demo.hdmirotationlock=false
 persist.hwc.mdpcomp.enable=true
@@ -75,9 +73,6 @@ debug.stagefright.ccodec=0
 wlan.wfd.hdcp=disable
 persist.debug.wfd.enable=1
 persist.sys.wfd.virtual=0
-
-# Perf
-ro.vendor.extension_library=libqti-perfd-client.so
 
 # Security patch level
 ro.lineage.build.vendor_security_patch=2018-01-01
