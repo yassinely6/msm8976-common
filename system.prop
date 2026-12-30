@@ -41,18 +41,15 @@ ro.sys.fw.dex2oat_thread_count=4
 
 # Display
 debug.enable.sglscale=1
-debug.mdpcomp.logs=0
-dev.pm.dyn_samplingrate=1
-persist.demo.hdmirotationlock=false
 persist.hwc.mdpcomp.enable=true
 persist.hwc.downscale_threshold=1.15
 ro.opengles.version=196610
 ro.sf.lcd_density=320
-debug.sf.latch_unsignaled=1
+debug.sf.auto_latch_unsignaled=true
 debug.sf.enable_gl_backpressure=1
 
 # Graphics
-debug.renderengine.backend=threaded
+debug.renderengine.backend=skiaglthreaded
 
 # GPS
 persist.gps.qc_nlp_in_use=1
