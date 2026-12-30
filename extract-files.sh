@@ -70,6 +70,20 @@ function blob_fixup() {
         vendor/lib/libqomx_jpegdec.so)
             patch_blob_hex "${2}" 0x12cd0 01 09
             ;;
+        lib64/hw/sensors.msm8952.so)
+            case "${DEVICE}" in
+                gts210velte|gts210vewifi)
+                    # Bug #24: HWSensorBase::set_enable - check this->handle == 2 and enable-only before mag buffer/trigger setup
+                    patch_blob_hex "${2}" 0x0e93c \
+                        bf0a007101040054fa0313aa568f40f801008092e00316aa47eaff97f70300aa60000090009c3391e2031f32e10316aa51e9ff97480340f9e97f60b22981178b29fd609306696938 \
+                        34040036682e42b91f090071c10300547a220091560340f901008092e00316aa45eaff97f70300aa60000090009c3391e2031f32e10316aa4fe9ff97480340f9e90600d106696938
+                    # Bug #25: Magnetometer::set_enable - gate Magnetic_Enable/Disable on 64-bit enabled_mask instead of single enabled byte
+                    patch_blob_hex "${2}" 0x0f110 \
+                        88624039f303022af503012a8800003575000036a7e8ff970500001488000034a802001248000037 \
+                        882640f9f303022a3500001295000034e80000b5a7e8ff9705000014082dd39a1f0500f141000054
+                    ;;
+            esac
+            ;;
     esac
 }
 
