@@ -67,6 +67,13 @@ function blob_fixup() {
         vendor/lib/libqomx_jpegenc_pipe.so)
             patch_blob_hex "${2}" 0x25b68 01 09
             ;;
+        vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc)
+            sed -i \
+                -e 's|writepid /dev/cpuset/foreground/tasks|task_profiles ProcessCapacityHigh|g' \
+                -e '/start vendor\.move_data_sh/d' \
+                -e '/^service vendor\.move_data_sh /,/^$/d' \
+                "${2}"
+            ;;
         vendor/lib/libqomx_jpegdec.so)
             patch_blob_hex "${2}" 0x12cd0 01 09
             ;;
